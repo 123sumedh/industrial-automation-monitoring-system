@@ -107,6 +107,7 @@ opc.tcp://127.0.0.1:4840/industrial/server/
 | Emergency status is true | `EMERGENCY` | CRITICAL | Emergency status becomes false |
 
 Separate activation and clearing thresholds (hysteresis) help avoid repeated alarm toggling around a single threshold.
+<img width="1915" height="1092" alt="image" src="https://github.com/user-attachments/assets/2c3f0dbe-36e9-41a6-9e35-297318cf26e8" />
 
 ## Getting Started
 
@@ -297,8 +298,6 @@ industrial-automation-monitoring-system/
 ## Author
 
 **Your Name**  
-Add your GitHub profile and LinkedIn profile here if you want them displayed publicly.
-
----
+Sumedh S K 
 
 This project was developed as a learning prototype to explore the integration of backend software engineering with industrial communication and monitoring concepts.
