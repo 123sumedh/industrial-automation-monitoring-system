@@ -5,8 +5,8 @@ A full-stack industrial monitoring prototype built with **Java Spring Boot, Reac
 > **Project scope:** This is a software prototype. A Python `asyncua` server simulates the machine and its sensors. It has not been connected to a physical PLC, motor or factory equipment.
 
 ## Dashboard Preview
+<img width="1906" height="1070" alt="image" src="https://github.com/user-attachments/assets/a70d2ff6-43d5-4ca1-aee3-d86d8c973953" />
 
-![Industrial Automation Dashboard](assets/dashboard.webp)
 
 The dashboard screenshot shows live temperature, pressure and voltage readings, along with the motor control panel. Motor speed feedback is not currently displayed reliably in the dashboard; this is a known limitation.
 
